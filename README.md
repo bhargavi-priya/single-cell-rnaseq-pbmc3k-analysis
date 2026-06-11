@@ -43,7 +43,7 @@ PBMC 3K dataset (10x Genomics) containing ~3000 peripheral blood immune cells.
 - UMAP_clusters.png
 - Heatmap.png
 - Marker_Genes.csv
-- pbmc_seurat.rds
+
 
 ## Skills Demonstrated
 - scRNA-seq analysis
