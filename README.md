@@ -42,6 +42,8 @@ PBMC 3K dataset (10x Genomics) containing ~3000 peripheral blood immune cells.
 - PCA_plot.png
 - UMAP_clusters.png
 - Heatmap.png
+- ElbowPlot.png
+- UMAP_clusters,png
 - Marker_Genes.csv
 
 
